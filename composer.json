@@ -1,0 +1,12 @@
+{
+    "name": "macbook/ecommerce",
+    "authors": [
+        {
+            "name": "famonjena",
+            "email": "famonjena4420437@gmail.com"
+        }
+    ],
+    "require": {
+        "flightphp/core": "^3.19"
+    }
+}
